@@ -26,6 +26,13 @@ Mirrors the CardioQuest app's design system (source: `/Users/kiranbadam/Document
 - Emoji-driven iconography
 - Accent color adapted: coral (#FF4D6D) → cyan (#00d2ff) for spy theme
 
+### Logo: "The Search for X"
+- Magnifying glass SVG with a glowing italic "x" variable inside the lens
+- "Algebra" in cyan gradient (#00d2ff → #00a8cc), "Quest" in gold gradient (#FFD700 → #FFE44D)
+- Outfit font, weight 800
+- **Animation:** Magnifying glass gently scans side-to-side (3s ease-in-out infinite), "x" pulses with golden glow (2s ease-in-out infinite)
+- Used in: nav bar (smaller, inline), hero section (larger, animated), favicon (static magnifying glass with x)
+
 ## 2. Tech Stack
 
 | Layer | Technology |
