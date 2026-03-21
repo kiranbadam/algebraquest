@@ -20,6 +20,11 @@ export const metadata: Metadata = {
   title: "AlgebraQuest — Your Mission: Master Algebra",
   description:
     "An interactive algebra learning app for 7th graders. Solve missions, crack codes, and master math.",
+  openGraph: {
+    title: "AlgebraQuest",
+    description: "A spy-themed algebra learning app for 7th graders",
+    type: "website",
+  },
 };
 
 export default function RootLayout({
