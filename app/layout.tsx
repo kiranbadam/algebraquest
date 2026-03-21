@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Outfit, Inter } from "next/font/google";
 import "./globals.css";
 import Navigation from "@/components/Navigation";
+import Providers from "@/components/Providers";
 
 const outfit = Outfit({
   variable: "--font-heading",
@@ -29,8 +30,10 @@ export default function RootLayout({
       <body
         className={`${outfit.variable} ${inter.variable} antialiased bg-navy text-foreground min-h-screen`}
       >
-        <Navigation />
-        <main className="pt-16">{children}</main>
+        <Providers>
+          <Navigation />
+          <main className="pt-16">{children}</main>
+        </Providers>
       </body>
     </html>
   );
