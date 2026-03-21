@@ -87,7 +87,7 @@ export default function CoachChat({ problemContext, onClose }: CoachChatProps) {
 
   const messageVariants = {
     hidden: { opacity: 0, y: 12 },
-    visible: { opacity: 1, y: 0 },
+    visible: { opacity: 1, y: 0, transition: { duration: 0.2, ease: "easeOut" as const } },
   };
 
   return (
