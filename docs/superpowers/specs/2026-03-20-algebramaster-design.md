@@ -133,7 +133,9 @@ Each topic has 5 levels of increasing difficulty:
 
 ### Template System
 
-Problems are generated from parameterized templates with controlled difficulty. Each template defines:
+Problem templates are defined as static TypeScript modules (one file per unit, e.g., `lib/problems/unit-4-equations.ts`). Templates are code, not database records — they ship with the app and generate problems at runtime on the client.
+
+Each template defines:
 - The problem structure (e.g., `ax + b = c`)
 - Parameter ranges per difficulty level
 - The algorithm to compute the correct answer
@@ -255,6 +257,7 @@ CardioQuest-style layout:
 - name
 - avatar_url
 - provider (google | microsoft)
+- role (student | parent, default student)
 - xp (integer, default 0)
 - level (integer, default 1)
 - streak_count (integer, default 0)
