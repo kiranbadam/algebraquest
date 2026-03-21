@@ -1,4 +1,4 @@
-# Code Academy 7 (AlgebraMaster) — Design Spec
+# AlgebraQuest — Design Spec
 
 A fun, interactive, and intelligent algebra learning app for 7th graders in the Lake Washington School District. Built as a Next.js web app deployed on Vercel, themed as a spy/tech agency adventure where solving algebra problems advances missions.
 
@@ -12,7 +12,7 @@ Comprehensive algebra learning platform with four modes: adaptive practice, curr
 - Secondary: Parent (read-only dashboard)
 
 ### Theme
-**Code Academy 7** — a secret math-powered spy agency. Each curriculum unit is a mission. The student is a junior agent. The AI tutor is an encouraging "Agent Coach."
+**AlgebraQuest** — a secret math-powered spy agency. Each curriculum unit is a mission. The student is a junior agent. The AI tutor is an encouraging "Agent Coach."
 
 ### Design Reference
 Mirrors the CardioQuest app's design system (source: `/Users/kiranbadam/Documents/cardioquest/cardio-quest`):
@@ -198,7 +198,7 @@ The AI Coach system prompt enforces:
 ### 6.1 Mission HQ (Home Dashboard)
 
 CardioQuest-style layout:
-- Glass nav bar: logo (🕵️ Code Academy 7), nav links (Missions, Homework, Test Prep, Profile), mobile hamburger
+- Glass nav bar: logo (🕵️ AlgebraQuest), nav links (Missions, Homework, Test Prep, Profile), mobile hamburger
 - Hero section: animated spy emoji, gradient welcome message, progress bar
 - Math Fact of the Day (glass card)
 - Current Mission (highlighted card with progress bar and Continue CTA)
@@ -352,7 +352,7 @@ Consecutive days with 5+ problems solved. Displayed in nav bar. Streak freeze no
 - Help Squad — use AI coach 10 times
 - Photo Analyst — use homework photo helper 5 times
 - Test Ready — complete 3 test prep quizzes
-- Algebra Master — complete all 9 missions
+- AlgebraQuest Complete — complete all 9 missions
 
 ### No Leaderboards
 To avoid discouraging struggling students. All competition is against yourself.
