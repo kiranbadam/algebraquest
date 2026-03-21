@@ -1,0 +1,17 @@
+export const mathFacts: string[] = [
+  "The equals sign (=) was invented in 1557 by Robert Recorde, who was tired of writing 'is equal to' over and over.",
+  "The word 'algebra' comes from the Arabic 'al-jabr', meaning 'reunion of broken parts'.",
+  "Zero is the only number that is neither positive nor negative.",
+  "A googol is 1 followed by 100 zeros. Google was named after it (with a misspelling).",
+  "Every odd number has the letter 'e' in it when spelled out in English.",
+  "The number 1 is NOT considered a prime number.",
+  "If you multiply 111,111,111 by 111,111,111, you get 12,345,678,987,654,321.",
+  "The Fibonacci sequence appears everywhere in nature — flower petals, pinecones, and hurricanes.",
+  "Pi has been calculated to over 100 trillion digits, and it never repeats.",
+  "Ancient Egyptians used algebra over 3,600 years ago.",
+  "The symbol for division (÷) is called an obelus.",
+  "Negative numbers were once considered 'absurd' by many mathematicians.",
+  "The most famous unsolved math problem has a $1 million prize.",
+  "A 'jiffy' is an actual unit of time: 1/100th of a second.",
+  "The number 7 is considered the most popular 'random' number people pick.",
+];
